@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.card{
+  width: 60%;
+  margin: 40px auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+}
+
+h4{
+  text-align: center;
+  background: #e5e5e5;
+  padding: 15px;
+  margin: 0;
+}
+
+.info{
+  color: red;
+  font-weight: bold;
+}
+
+form{
+  padding: 20px;
+}
+
+.row{
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+label{
+  width: 35%;
+  color: #555;
+}
+
+input, select{
+  width: 65%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.regen{
+  background: #4779d6;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.actions{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.valider{
+  background: #026902;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+}
+
+.annuler{
+  background: #e41811;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+}
+</style>
+<body>
+    <section class="card">
+  <h4>Création de votre compte d'accès</h4>
+
+  <ul class="info">
+    <li>Tous les champs sont obligatoires</li>
+    <li>Le mot de passe doit contenir 8 caractères minimum avec un mélange de chiffres et de lettres.</li>
+  </ul>
+
+  <form>
+    <div class="row">
+      <label>Type d'identifiant :</label>
+      <select>
+        <option>Sélectionnez le type d'identifiant</option>
+        <option>Numéro Carte étudiant</option>
+        <option>Numéro de table</option>
+        <option>CIN / Passeport</option>
+        <option>INE</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label>Votre Identifiant :</label>
+      <input type="text" placeholder="Votre Identifiant">
+    </div>
+
+    <div class="row">
+      <label>Nom :</label>
+      <input type="text" placeholder="Nom de famille">
+    </div>
+
+    <div class="row">
+      <label>Prénoms :</label>
+      <input type="text" placeholder="Prénoms">
+    </div>
+
+    <div class="row">
+      <label>Mot de passe :</label>
+      <input type="password" placeholder="Créer un mot de passe">
+    </div>
+
+    <div class="row">
+      <label>Confirmation :</label>
+      <input type="password" placeholder="Confirmer votre mot de passe">
+    </div>
+
+    <div class="row">
+      <label>E-mail personnel :</label>
+      <input type="email" placeholder="E-mail personnel">
+    </div>
+
+    <div class="row captcha">
+      <label>Captcha :</label>
+      <input type="text" placeholder="Saisissez les caractères ci-dessous">
+    </div>
+
+    <button class="regen">Régénérer</button>
+
+    <div class="actions">
+      <button class="valider">Valider</button>
+      <button class="annuler">Annuler</button>
+    </div>
+  </form>
+</section>
+</body>
+</html>

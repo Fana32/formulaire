@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        section{
+            width: 50%;
+            border: 1px solid ;
+            border-radius: 5px;
+            margin-left: 25%;
+        }
+        h4{
+            text-align: center;
+            background-color:lightgray ;
+            padding: 20px;
+        }
+       #info{
+            background-color: skyblue;
+        margin: 5px;
+        color: rgb(34, 137, 177);
+        padding: 15px;
+        border-radius: 5px;
+        }
+        input{
+            padding: 6px;
+            border-radius: 5px;
+            width: 80%;
+            margin: 13px;
+        }
+        button{
+            padding: 6px;
+            color: white;
+            border-radius: 5px;
+        }
+        .divbtn button{
+            background-color: rgb(63, 151, 186);
+            border-color:rgb(63, 151, 186) ;
+        }
+        .divbtn{
+            margin-left: 70%;
+        }
+        .divtn{
+            background-color: orange;
+            text-align: center;
+            padding: 10px 20px;
+          border-color: orange;
+        }
+        .divbt{
+            background-color: rgb(41, 41, 204);
+             padding: 10px 20px;
+           border-color:rgb(41, 41, 204) 
+        }
+        a{
+     display: inline-block;     
+    background-color: #28a745; 
+    color: white;               
+    padding: 10px 20px;         
+    text-decoration: none;      
+    border-radius: 5px;         
+    font-weight: bold;
+    text-align: center;
+        }
+        .input-icon{
+  position: relative;
+  width: 100%;
+}
+
+.input-icon i{
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgb(17, 17, 17);
+
+}
+
+.input-icon input{
+  padding-left: 35px;
+}
+    </style>
+</head>
+<body>
+    <section>  
+      <h4>Espace étudiants</h4>  
+         <div id="info">Veuillez renseigner le nom d'utilisateur et le mot de passe</div>
+         <form >
+            <div class="input-icon">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Nom d'utilisateur">
+          </div>
+          <div class="input-icon">
+             <i class="fa fa-lock"></i>
+            <input type="password" placeholder="Mot de passe">
+             </div>     
+             <div class="divbtn"> 
+                <button >Se connecter</button>
+             </div>
+                 </form>
+          <div class="tn">
+             <button class="divtn">Mot de passe oublié?</button>
+             <button class="divbt">Vérifier autorisation?</button>
+          <a href="compte.html">Créer un compte </a>
+    </section>
+</body>
+</html>
